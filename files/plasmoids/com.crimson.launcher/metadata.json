@@ -1,0 +1,1 @@
+{"KPackageStructure":"Plasma/Applet","X-Plasma-API-Minimum-Version":"6.0","X-Plasma-Provides":["org.kde.plasma.launchermenu"],"KPlugin":{"Id":"com.crimson.launcher","Name":"Crimson Launcher","Version":"1.0","License":"GPL-3.0"}}
